@@ -1,0 +1,28 @@
+{
+	"FileVersion": 3,
+	"Version": 2,
+	"VersionName": "2.4.0",
+	"FriendlyName": "Vantage Digital Labs",
+	"Description": "AI-powered NPC dialogue, voice synthesis, and episodic memory for games",
+	"Category": "AI",
+	"CreatedBy": "Vantage Digital Labs Limited",
+	"CreatedByURL": "https://vantage-digital.online",
+	"DocsURL": "https://vantage-digital.online/resources/documentation",
+	"SupportURL": "mailto:store@vantage-digital.online",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "VantageLabs",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Linux",
+				"Mac"
+			]
+		}
+	]
+}
