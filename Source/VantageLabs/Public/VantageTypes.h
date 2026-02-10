@@ -62,7 +62,7 @@ struct FVantageChatResponse
     UPROPERTY(BlueprintReadOnly, Category = "Vantage")
     float LatencyMs = 0.f;
 
-    bool HasAudio() const { return !AudioUrl.IsEmpty(); }
+    FORCEINLINE bool HasAudio() const { return !AudioUrl.IsEmpty(); }
 };
 
 DECLARE_DELEGATE_OneParam(FOnChatResponse, const FVantageChatResponse&);
