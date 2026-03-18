@@ -43,4 +43,5 @@ private:
     FString Region;
     bool bConnected = false;
     float LastLatencyMs = 0.f;
+    int32 MaxRetries = 3;
 };
