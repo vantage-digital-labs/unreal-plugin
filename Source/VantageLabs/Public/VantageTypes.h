@@ -34,6 +34,10 @@ struct FVantageChatRequest
 
     UPROPERTY(BlueprintReadWrite, Category = "Vantage")
     int32 MaxTokens = 256;
+
+    /** Request timeout in milliseconds. 0 = use subsystem default. */
+    UPROPERTY(BlueprintReadWrite, Category = "Vantage")
+    int32 TimeoutMs = 0;
 };
 
 USTRUCT(BlueprintType)
