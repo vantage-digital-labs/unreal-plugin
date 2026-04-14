@@ -34,10 +34,6 @@ struct FVantageChatRequest
 
     UPROPERTY(BlueprintReadWrite, Category = "Vantage")
     int32 MaxTokens = 256;
-
-    /** Request timeout in milliseconds. 0 = use subsystem default. */
-    UPROPERTY(BlueprintReadWrite, Category = "Vantage")
-    int32 TimeoutMs = 0;
 };
 
 USTRUCT(BlueprintType)
@@ -66,7 +62,7 @@ struct FVantageChatResponse
     UPROPERTY(BlueprintReadOnly, Category = "Vantage")
     float LatencyMs = 0.f;
 
-    FORCEINLINE bool HasAudio() const { return !AudioUrl.IsEmpty(); }
+    bool HasAudio() const { return !AudioUrl.IsEmpty(); }
 };
 
 DECLARE_DELEGATE_OneParam(FOnChatResponse, const FVantageChatResponse&);
